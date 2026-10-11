@@ -14,11 +14,11 @@ The app scans for and connects to nearby Bluetooth devices to identify and commu
 
 ## Third-Party Services
 
-The following third-party services are active in release builds of the app. They are not active in debug builds.
+The app uses the following third-party services.
 
-### Firebase Analytics (Google LLC)
+### Firebase Analytics (Google LLC), only if you allow it
 
-Firebase Analytics is used to collect anonymous usage statistics to help improve the app.
+Firebase Analytics is used to collect usage statistics to help improve the app. It is off until you allow it: the app asks once when you first open it, and you can change your choice at any time with **Share usage statistics** on the app's About screen. If you don't allow it, no usage statistics are collected or sent.
 
 Data collected includes:
 - Device model and OS version
@@ -42,7 +42,7 @@ Crash reports do not contain personally identifiable information. Crashlytics da
 
 ## Data Retention
 
-Analytics and crash data is retained according to Google's standard Firebase data retention policies. Locally stored preferences (selected camera address) can be cleared by uninstalling the app or clearing the app's data via Android Settings.
+Crash data, and usage statistics if you allowed them, are retained according to Google's standard Firebase data retention policies. Locally stored preferences (selected camera address) can be cleared by uninstalling the app or clearing the app's data via Android Settings.
 
 ## Contact
 
